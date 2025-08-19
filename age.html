@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Age Comparison</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2em; }
+        .result { margin-top: 1em; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Age Comparison</h1>
+    <p>My age is <span id="myAge">25</span>.</p>
+    <label for="userAge">Enter your age: </label>
+    <input type="number" id="userAge" min="0" />
+    <button onclick="compareAges()">Compare</button>
+    <div class="result" id="result"></div>
+    <script src="age.js"></script>
+</body>
+</html>
